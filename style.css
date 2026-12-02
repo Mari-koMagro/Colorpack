@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0px;
+}
+.imgs {
+    max-width: 964px;
+}
+.imgs img {
+    /* display: flex; */
+    /* flex-direction: row; */
+    width: 81px;
+    height: 83px;
+    background-color: black;
+    margin-right: 100px;
+    /* margin-left: 80px; */
+}
+
+
+hr {
+    border: 4px solid #17C0EB;
+    margin-right: 700px;
+}
+.text {
+    max-width: 864px;
+    max-height: 260px;
+}
+
+
+.card {
+    /* max-width: 864px; */
+    margin: 0px 80px 16px 80px;
+    /* margin-bottom: 16px; */
+    border-bottom: #17C0EB 5px solid;
+    border-top: #17C0EB 5px solid;
+    border-radius: 30px;
+    padding: 57px 380px 57px 25px;
+}
+.card p {
+    padding-top: 22px;
+}
+
+
+.money img {
+    width: 1026px;
+    height: 543px;
+}
+
+
+.grids img {
+    width: 81px;
+    height: 83px;
+    background-color: black;
+}
+.grids {
+    border: black 2px solid;
+    border-radius: 20px;
+    padding: 20px;
+}
+.gridss {
+    display:flex;
+}
